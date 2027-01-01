@@ -383,6 +383,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [bloopsub](https://github.com/fathiraz/bloopsub) - A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
 - [bnuc](https://github.com/sumant1122/bnuc) - Minimalist zero-daemon Linux micro-VM container engine for Apple Silicon macOS built on Virtualization.framework, running isolated Alpine Linux sandboxes for AI agents with optional virtio-fs mounts, NAT networking, and interactive TTY shells.
 - [boapi](https://github.com/immannino/boapi) - Spec-first OpenAPI 3.0 and 3.1 to Blood generator producing JSON models, `@derive(http.Api)` servers, typed SDK clients, and breaking-change diffs.
+- [boldjoh](https://github.com/yedoma-labs/boldjoh) - Pre-alpha command-line tool that tracks expiry dates for signing certificates, provisioning profiles, domains and custom deadlines.
 - [bouze](https://github.com/sebastienros/bouze) - Parallel static site generator written in pure Blood with YAML workflows, Liquid templates, Markdown diagrams and MathML, MiniSearch indexing, link checks, and a built-in HTTP server.
 - [bpcap](https://github.com/sn41lz/bpcap) - Zero-dependency `.pcap` and `.pcapng` streaming network packet analyzer, automated triage CLI, and MCP server written in Blood.
 - [bpdf](https://github.com/sn41lz/bpdf) - Zero-dependency PDF-to-Markdown, plain-text, metadata, full-text search CLI and MCP server written in Blood.
