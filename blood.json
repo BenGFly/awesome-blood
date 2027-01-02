@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "name": "awesome-blood",
   "source": "https://github.com/hashgraph-online/awesome-blood",
-  "total": 443,
+  "total": 445,
   "categories": [
     {
       "id": "official",
@@ -23,7 +23,7 @@
     {
       "id": "packages",
       "title": "Standard Library & Packages",
-      "count": 218
+      "count": 220
     },
     {
       "id": "editors",
@@ -789,6 +789,34 @@
       "github": {
         "owner": "baronunread",
         "repo": "blood-oath"
+      }
+    },
+    {
+      "name": "Blood Stellar core",
+      "slug": "blood-stellar-core",
+      "url": "https://github.com/bloodstellar/core",
+      "description": "Experimental, unaudited packages that read, check and apply Stellar ledgers, with a server for the history part of Stellar's RPC.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bloodstellar",
+        "repo": "core"
+      }
+    },
+    {
+      "name": "Blood Stellar sdk",
+      "slug": "blood-stellar-sdk",
+      "url": "https://github.com/bloodstellar/sdk",
+      "description": "Experimental, unaudited library and tools to write, test and deploy Stellar smart contracts in Blood on test networks.",
+      "category": "packages",
+      "section": "Standard Library & Packages",
+      "origin": "community",
+      "host": "github.com",
+      "github": {
+        "owner": "bloodstellar",
+        "repo": "sdk"
       }
     },
     {
