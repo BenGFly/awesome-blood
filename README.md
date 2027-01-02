@@ -360,6 +360,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Standard Library](https://github.com/anomalyco/blood/blob/dev/std/README.md) - Core standard library source and layout for collections, text, math, compression, host services, concurrency, runtime, and testing.
 - [stdnum](https://github.com/commondevelopernp/blood-stdnum) - Native Blood port of python-stdnum for parsing, validating and formatting standard numbers and codes.
 - [striscia](https://github.com/tedin7/striscia) - Pure-Blood EAN-13, EAN-8, UPC-A, Code 128, and GS1-128 barcode encoder with SVG and bitmap output and a WebAssembly target.
+- [Supabase for Blood](https://github.com/blood-sdks/supabase-blood) - Early, unofficial Supabase SDK for Blood covering the database, auth, storage, edge functions and realtime, for servers, command-line tools and desktop apps.
 - [Synapse](https://github.com/Desarius-Games/Synapse) - Transformer engine written in Blood and CUDA with checkpoint restart, LoRA and QLoRA training, and text generation.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API client generated from the official API description, on Blood's unaudited TLS.
 - [temporal-sdk-blood](https://github.com/mikeacjones/temporal-sdk-blood) - Unofficial Temporal SDK for Blood built on Temporal Core, with typed effects, workflow examples and property tests.
